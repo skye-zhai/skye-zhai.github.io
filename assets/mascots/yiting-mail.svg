@@ -1,0 +1,88 @@
+<svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yiting holding a felt envelope">
+  <defs>
+    <filter id="sh4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#4D3F7A" flood-opacity="0.20"/>
+    </filter>
+    <linearGradient id="vest4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDCBF3"/>
+      <stop offset="1" stop-color="#A98FD0"/>
+    </linearGradient>
+    <linearGradient id="hair4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2C56"/>
+      <stop offset="1" stop-color="#1C1432"/>
+    </linearGradient>
+    <radialGradient id="skin4" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#FCE5D0"/>
+      <stop offset="1" stop-color="#F2C9AC"/>
+    </radialGradient>
+    <linearGradient id="env4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFCF7"/>
+      <stop offset="1" stop-color="#F5EEDC"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#sh4)">
+    <!-- Hair back curtains -->
+    <path d="M56 100 Q 50 200 78 224 L 92 222 L 88 100 Z" fill="url(#hair4)"/>
+    <path d="M144 100 Q 150 200 122 224 L 108 222 L 112 100 Z" fill="url(#hair4)"/>
+
+    <!-- Body / vest -->
+    <path d="M70 152 Q 56 165 56 224 L 144 224 Q 144 165 130 152 Q 100 144 70 152 Z" fill="url(#vest4)"/>
+
+    <!-- Both arms forward (holding envelope) -->
+    <path d="M64 154 Q 50 168 50 192 Q 50 200 60 200 Q 70 200 70 192 Q 70 178 76 168 Z" fill="#FFFCF7"/>
+    <path d="M136 154 Q 150 168 150 192 Q 150 200 140 200 Q 130 200 130 192 Q 130 178 124 168 Z" fill="#FFFCF7"/>
+
+    <!-- Hands -->
+    <circle cx="60" cy="198" r="9" fill="url(#skin4)"/>
+    <circle cx="140" cy="198" r="9" fill="url(#skin4)"/>
+
+    <!-- ── Envelope ── -->
+    <g transform="translate(48 170) rotate(-3)">
+      <rect x="0" y="0" width="104" height="56" rx="6" fill="url(#env4)" stroke="#C9B8E8" stroke-width="1.5"/>
+      <!-- Flap -->
+      <path d="M0 0 L 52 32 L 104 0 Z" fill="#EFE5F8" stroke="#C9B8E8" stroke-width="1.2"/>
+      <!-- Wax seal -->
+      <circle cx="52" cy="32" r="9" fill="#6B5BA5"/>
+      <path d="M48 30 Q 52 36 56 30 Q 54 33 52 33 Q 50 33 48 30 Z" fill="#4D3F7A"/>
+      <!-- Letter peek -->
+      <line x1="20" y1="14" x2="38" y2="14" stroke="#C9B8E8" stroke-width="1" opacity="0.4"/>
+      <line x1="20" y1="20" x2="34" y2="20" stroke="#C9B8E8" stroke-width="1" opacity="0.4"/>
+    </g>
+
+    <!-- Tiny hearts floating around -->
+    <g transform="translate(170 70)">
+      <path d="M0 -2 C -3 -5 -7 -2 -5 1 L 0 6 L 5 1 C 7 -2 3 -5 0 -2 Z" fill="#F4C9D7"/>
+    </g>
+    <g transform="translate(30 90)">
+      <path d="M0 -2 C -3 -5 -7 -2 -5 1 L 0 6 L 5 1 C 7 -2 3 -5 0 -2 Z" fill="#F4C9D7" opacity="0.7"/>
+    </g>
+
+    <!-- ── Head ── -->
+    <ellipse cx="100" cy="100" rx="42" ry="48" fill="url(#skin4)"/>
+
+    <!-- Hair front / fringe -->
+    <path d="M58 82 Q 70 53 100 50 Q 134 48 144 82 Q 140 94 130 86 Q 118 70 100 72 Q 86 70 76 86 Q 66 92 58 82 Z" fill="url(#hair4)"/>
+    <path d="M58 96 Q 64 88 73 92 L 70 118 Q 60 112 58 96 Z" fill="url(#hair4)"/>
+    <path d="M142 96 Q 136 88 127 92 L 130 118 Q 140 112 142 96 Z" fill="url(#hair4)"/>
+
+    <!-- Eyes (closed happy ^^) -->
+    <path d="M78 110 Q 84 105 90 110" stroke="#2A2540" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M110 110 Q 116 105 122 110" stroke="#2A2540" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+
+    <!-- Eyebrows -->
+    <path d="M78 96 Q 84 93 90 96" stroke="#3A2C56" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M110 96 Q 116 93 122 96" stroke="#3A2C56" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Smile -->
+    <path d="M88 126 Q 100 134 112 126" stroke="#8A4960" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+    <!-- Blush (rosier for warm contact) -->
+    <ellipse cx="74" cy="122" rx="7" ry="4.5" fill="#F4A8C0" opacity="0.65"/>
+    <ellipse cx="126" cy="122" rx="7" ry="4.5" fill="#F4A8C0" opacity="0.65"/>
+
+    <!-- Vest details -->
+    <line x1="100" y1="155" x2="100" y2="222" stroke="#5D4988" stroke-width="1.5" opacity="0.4"/>
+    <path d="M84 152 Q 100 144 116 152 L 114 162 Q 100 156 86 162 Z" fill="#9576B8"/>
+  </g>
+</svg>

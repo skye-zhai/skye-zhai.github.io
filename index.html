@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yiting Zhai · International Growth & Cross-border PM</title>
+<meta name="description" content="Yiting Zhai — International user growth and cross-border e-commerce product manager. Currently at JD.com, previously Keeta (Saudi Arabia) and Meituan." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.92em' font-size='90'>✦</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500;9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ───────── felt grain overlay ───────── -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ───────── nav ───────── -->
+<nav class="nav">
+  <a href="#top" class="nav__brand">
+    <span class="nav__dot"></span>
+    Yiting&nbsp;Zhai
+  </a>
+  <div class="nav__links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ───────── floating felt shapes (decor) ───────── -->
+<div class="felt-blob felt-blob--1" aria-hidden="true"></div>
+<div class="felt-blob felt-blob--2" aria-hidden="true"></div>
+<div class="felt-blob felt-blob--3" aria-hidden="true"></div>
+
+<!-- ───────── hero ───────── -->
+<header id="top" class="hero">
+
+  <!-- Layer 0: ambient halos -->
+  <div class="hero__halo hero__halo--1" aria-hidden="true"></div>
+  <div class="hero__halo hero__halo--2" aria-hidden="true"></div>
+  <div class="hero__halo hero__halo--3" aria-hidden="true"></div>
+
+  <!-- Layer 1: starfield canvas -->
+  <canvas class="hero__sky" aria-hidden="true"></canvas>
+
+  <!-- Layer 2: floating system-status labels -->
+  <div class="status-grid" aria-hidden="true">
+    <span class="status status--tl">
+      <span class="status__dot"></span>
+      growth signal · live
+    </span>
+    <span class="status status--tr">
+      <span class="status__icon">✦</span>
+      Hong Kong · GMT+8
+    </span>
+    <span class="status status--bl">
+      <span class="status__dot status__dot--mint"></span>
+      open to new conversations
+    </span>
+    <button class="status status--br status--btn" id="audio-toggle" type="button" aria-label="Toggle sound">
+      <span class="status__icon" id="audio-icon">♪</span>
+      <span id="audio-label">enable sound</span>
+    </button>
+  </div>
+
+  <!-- Layer 3: content -->
+  <div class="hero__inner">
+    <div class="hero__text">
+      <span class="eyebrow">
+        <span class="eyebrow__dot"></span>
+        Hello, I'm
+      </span>
+
+      <div class="hero__name-wrap" data-text="Yiting Zhai">
+        <canvas class="hero__name-canvas" aria-label="Yiting Zhai"></canvas>
+        <h1 class="visually-hidden">Yiting Zhai</h1>
+        <span class="hero__name-hint" aria-hidden="true">↳ hover the name</span>
+      </div>
+
+      <p class="hero__tag">
+        International User Growth&nbsp;·&nbsp;Cross-border&nbsp;E-commerce&nbsp;PM
+      </p>
+      <p class="hero__lede">
+        I turn user behavior and business flows into measurable growth — through
+        product nudges, subsidy strategy, and attribution that closes the loop.
+        Currently building cross-border commerce at&nbsp;JD.com.
+      </p>
+      <div class="hero__cta">
+        <a href="#experience" class="btn btn--primary">
+          See my work
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="mailto:zhaiyitingting@126.com" class="btn btn--ghost">
+          Get in touch
+        </a>
+      </div>
+
+      <ul class="hero__chips">
+        <li class="chip chip--lilac">SQL · Data-driven</li>
+        <li class="chip chip--butter">Cross-border</li>
+        <li class="chip chip--mint">User Growth</li>
+        <li class="chip chip--blush">中 / EN bilingual</li>
+      </ul>
+    </div>
+
+    <div class="hero__portrait">
+      <div class="portrait-frame">
+        <div class="portrait-frame__inner">
+          <img src="assets/portrait.jpg" alt="Yiting Zhai at Cabo da Roca, Portugal" onerror="this.parentElement.classList.add('no-img')" />
+          <div class="portrait-fallback">
+            <svg viewBox="0 0 80 80" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="10" y="20" width="60" height="44" rx="6"/>
+              <circle cx="40" cy="44" r="12"/>
+              <circle cx="40" cy="44" r="5" fill="currentColor" fill-opacity="0.15"/>
+              <path d="M26 20l4-6h20l4 6"/>
+              <circle cx="58" cy="30" r="1.5" fill="currentColor"/>
+            </svg>
+            <small>Save your photo as<br/><code>assets/portrait.jpg</code></small>
+          </div>
+        </div>
+        <div class="portrait-tag portrait-tag--1">✦ Lisbon · 2025</div>
+        <div class="portrait-tag portrait-tag--2">growth ↗</div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ───────── about ───────── -->
+<section id="about" class="section">
+  <div class="section__head section__head--mascot">
+    <img src="assets/mascots/yiting-heart.svg" alt="" class="mascot mascot--about" />
+    <span class="section__kicker">01 — Snapshot</span>
+    <h2 class="section__title">A product manager <em>obsessed</em> with how users actually behave.</h2>
+  </div>
+
+  <div class="about">
+    <div class="about__card felt-card">
+      <h3>Where I focus</h3>
+      <p>
+        I work on the messy seams of cross-border commerce — where users hop
+        across markets, payment rails, and trust levels. My job is to design
+        product surfaces and incentive logic that quietly resolve those frictions,
+        then prove the lift with clean attribution.
+      </p>
+      <p>
+        Five years in, my track has covered Mainland China, Hong Kong & Macao,
+        Saudi Arabia, and global JD direct-mail markets — across growth, supply,
+        and merchant-tooling products.
+      </p>
+    </div>
+
+    <div class="about__stats">
+      <div class="stat felt-card felt-card--mint">
+        <div class="stat__num">¥7.91M</div>
+        <div class="stat__label">GMV driven by direct-mail re-routing <span class="stat__sub">2026 Q1</span></div>
+      </div>
+      <div class="stat felt-card felt-card--butter">
+        <div class="stat__num">18.4%</div>
+        <div class="stat__label">Market share in Jeddah <span class="stat__sub">launch month</span></div>
+      </div>
+      <div class="stat felt-card felt-card--blush">
+        <div class="stat__num">+5.93<small>pp</small></div>
+        <div class="stat__label">New-landlord activation lift <span class="stat__sub">→ 69.13%</span></div>
+      </div>
+      <div class="stat felt-card felt-card--lilac">
+        <div class="stat__num">L5 → L7</div>
+        <div class="stat__label">Promoted twice at Meituan <span class="stat__sub">in 2.5 years</span></div>
+      </div>
+    </div>
+
+    <div class="about__skills felt-card felt-card--soft">
+      <h3>Core toolkit</h3>
+      <div class="skill-grid">
+        <div class="skill">
+          <div class="skill__icon">📊</div>
+          <div class="skill__body">
+            <strong>Growth & data analysis</strong>
+            <span>SQL, AI-assisted analysis, attribution & funnel design</span>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill__icon">🌏</div>
+          <div class="skill__body">
+            <strong>International business</strong>
+            <span>Saudi Arabia, HK/Macao, JD global direct-mail markets</span>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill__icon">💬</div>
+          <div class="skill__body">
+            <strong>Cross-cultural collaboration</strong>
+            <span>Bilingual Chinese / English, multi-region stakeholders</span>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill__icon">🧩</div>
+          <div class="skill__body">
+            <strong>Product 0→1 & tooling</strong>
+            <span>Configurable, trackable, reusable platform capabilities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── experience ───────── -->
+<section id="experience" class="section">
+  <div class="section__head section__head--mascot">
+    <img src="assets/mascots/yiting-chart.svg" alt="" class="mascot mascot--experience" />
+    <span class="section__kicker">02 — Experience</span>
+    <h2 class="section__title">Seven projects, three companies, one through-line: <em>growth that's attributable.</em></h2>
+  </div>
+
+  <!-- JD -->
+  <article class="company">
+    <header class="company__head">
+      <div class="company__badge company__badge--jd">JD</div>
+      <div class="company__meta">
+        <h3>JD.com</h3>
+        <p>Cross-border E-commerce Product Manager · <span>Aug 2025 — Present</span></p>
+        <small>JD Worldwide — HK/Macao & overseas user cross-border transactions: official direct-mail conversion, offline acquisition, cross-border after-sales.</small>
+      </div>
+    </header>
+
+    <div class="projects">
+      <!-- P1 -->
+      <div class="project felt-card">
+        <div class="project__num">P·01</div>
+        <h4 class="project__title">Unofficial-Forwarder Detection → Official Direct-Mail Conversion</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>HK/Macao & overseas users placed orders via third-party parcel forwarders, leaking cross-border demand to external logistics chains outside JD's official pipeline.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Built detection on overseas IP + forwarder-address keywords to flag suspected forwarder orders at checkout, then nudged users to switch to their real overseas address and JD's official direct-mail service.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>Attribution defined as <em>"clicked switch / saw prompt → completed same-day order with overseas address."</em></p>
+            <div class="metric-row">
+              <div class="metric"><b>5,991</b><span>orders, Q1 2026</span></div>
+              <div class="metric"><b>¥7.91M</b><span>GMV driven</span></div>
+              <div class="metric"><b>¥2.64M</b><span>avg monthly GMV</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- P2 -->
+      <div class="project felt-card">
+        <div class="project__num">P·02</div>
+        <h4 class="project__title">HK Offline Acquisition · Referral-Fission Toolkit</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>Hong Kong offline geo-promo invites were impossible to attribute — one-off events couldn't be measured, replicated, or compared.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Designed an offline referral-fission tool: QR / link sharing, new-vs-existing-user detection, invite-relationship binding, conversion stats. Locked down attribution + retro framework around the offline funnel.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>Upgraded geo-promo from one-off events into a quantifiable, repeatable growth loop.</p>
+            <div class="metric-row">
+              <div class="metric"><b>~3,900</b><span>new users / month after launch</span></div>
+              <div class="metric"><b>2026</b><span>productionized</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- P3 -->
+      <div class="project felt-card">
+        <div class="project__num">P·03</div>
+        <h4 class="project__title">Self-operated Cross-border After-Sales & Reverse Fulfillment</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>Cross-border after-sales for JD Worldwide first-party goods leaned on human CS — return / exchange flows were incomplete, slow, and erosive to trust.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Designed self-service returns, exchanges, and door-to-door pickup; users can now open and track requests end-to-end.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>Expected to shift after-sales self-service rate toward ~40%, cutting CS load and lifting cross-border service confidence.</p>
+            <div class="metric-row">
+              <div class="metric"><b>~40%</b><span>self-service rate target</span></div>
+              <div class="metric"><b>↓ CS load</b><span>fewer manual touches</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- KEETA -->
+  <article class="company">
+    <header class="company__head">
+      <div class="company__badge company__badge--keeta">K</div>
+      <div class="company__meta">
+        <h3>Keeta</h3>
+        <p>Overseas User Growth · <span>Dec 2024 — Jun 2025</span></p>
+        <small>Saudi Arabia · Jeddah city growth & central platform retention. New-city cold start, lifecycle activation, recall, subsidy efficiency.</small>
+      </div>
+    </header>
+
+    <div class="projects">
+      <div class="project felt-card">
+        <div class="project__num">P·04</div>
+        <h4 class="project__title">Jeddah C-end City Launch — Cold-Start Strategy</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>Entering a new city: low brand awareness, no first-order conversion playbook, no repurchase scaffolding.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Owned the user-side cold-start strategy across the full lifecycle — download, visit, first order, repurchase. Designed first-order incentives, lifecycle segmentation, in-app placement, and targeted recall for high-value cohorts.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>Strongest launch month in the cohort.</p>
+            <div class="metric-row">
+              <div class="metric"><b>18.4%</b><span>market share, month 1</span></div>
+              <div class="metric"><b>100K+</b><span>DAU</span></div>
+              <div class="metric"><b>36K+</b><span>orders</span></div>
+              <div class="metric"><b>50.0%</b><span>D7 repurchase</span></div>
+              <div class="metric"><b>30.2%</b><span>Tx UV / Visit UV</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project felt-card">
+        <div class="project__num">P·05</div>
+        <h4 class="project__title">Silent & Churned User Recall</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>Two cohorts to win back: 30-day silent users and 90-day churned users — generic re-engagement was wasting subsidy and missing both groups.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Built a layered recall framework on lifecycle stage × user value × visit activity × price sensitivity, then orchestrated push, in-app placements, campaign landing pages, and differentiated coupons.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>Sustainable weekly recall loop with healthy economics.</p>
+            <div class="metric-row">
+              <div class="metric"><b>100–300K</b><span>recalled buyers / week</span></div>
+              <div class="metric"><b>5–10%+</b><span>recall rate</span></div>
+              <div class="metric"><b>~$45</b><span>paid AOV</span></div>
+              <div class="metric"><b>~20%</b><span>paid subsidy rate</span></div>
+              <div class="metric"><b>42.6%</b><span>recalled W+1 retention</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- MEITUAN -->
+  <article class="company">
+    <header class="company__head">
+      <div class="company__badge company__badge--meituan">M</div>
+      <div class="company__meta">
+        <h3>Meituan</h3>
+        <p>Merchant / Tools Product Manager · <span>Jul 2022 — Dec 2024</span></p>
+        <small>Built merchant operating tools 0→1 and iterated supply-strategy platform. Promoted L5 → L7.</small>
+      </div>
+    </header>
+
+    <div class="projects">
+      <div class="project felt-card">
+        <div class="project__num">P·06</div>
+        <h4 class="project__title">New-Landlord Task System — Breaking the First-Order Wall</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>Newly-onboarded landlords weren't completing the operational actions that unlock their first sale. BD hand-holding didn't scale.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Ran correlation analysis between listing quality, service actions, and conversion to pick the first-order-critical behaviors. Built a state machine — <em>sign-up → go-do → claim-reward → done</em> — plus backend config for rewards, gates, and audience targeting.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>A landlord-side activation system that the BD team could leverage instead of replicate.</p>
+            <div class="metric-row">
+              <div class="metric"><b>+5.93pp</b><span>weekly daily new-landlord activation</span></div>
+              <div class="metric"><b>69.13%</b><span>activation rate reached</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project felt-card">
+        <div class="project__num">P·07</div>
+        <h4 class="project__title">Supply Center & "Capsule" Selection System</h4>
+
+        <div class="project__paw">
+          <div class="paw">
+            <div class="paw__tag paw__tag--problem">Problem</div>
+            <p>13 business lines, fragmented supply data, no shared selection / promotion tooling — every team rebuilt the same wheel.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--action">Action</div>
+            <p>Onboarded and governed supply data across all 13 lines. Iterated a cross-business selection platform with rule-based, algorithmic, and new-user selection modules; supported multi-team supply-strategy config and execution.</p>
+          </div>
+          <div class="paw">
+            <div class="paw__tag paw__tag--result">Result</div>
+            <p>Became a shared operating backbone for supply teams.</p>
+            <div class="metric-row">
+              <div class="metric"><b>13</b><span>business lines integrated</span></div>
+              <div class="metric"><b>200+</b><span>daily active operators</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ───────── education ───────── -->
+<section id="education" class="section">
+  <div class="section__head section__head--mascot">
+    <img src="assets/mascots/yiting-grad.svg" alt="" class="mascot mascot--education" />
+    <span class="section__kicker">03 — Education</span>
+    <h2 class="section__title">From bioinformatics labs to growth dashboards — <em>same instinct, different data.</em></h2>
+  </div>
+
+  <div class="edu-grid">
+    <div class="edu felt-card">
+      <div class="edu__year">2019 — 2022</div>
+      <h3>M.S. Bioinformatics</h3>
+      <p class="edu__school">Shanghai Jiao Tong University · School of Life Sciences & Technology</p>
+      <ul class="edu__honors">
+        <li>SJTU Graduate First-Class Academic Scholarship</li>
+        <li>First-author paper in <em>Frontiers in Microbiology</em> · IF 6.064</li>
+      </ul>
+    </div>
+
+    <div class="edu felt-card">
+      <div class="edu__year">2015 — 2019</div>
+      <h3>B.S. Medical Laboratory Technology</h3>
+      <p class="edu__school">Shanghai Jiao Tong University · School of Medicine</p>
+      <ul class="edu__honors">
+        <li>Shanghai Outstanding Graduate, 2019 · top 5%</li>
+        <li>SJTU Class-C Scholarship · top 30%</li>
+      </ul>
+    </div>
+
+    <div class="edu felt-card felt-card--soft edu--exchange">
+      <div class="edu__year">Exchanges</div>
+      <h3>International Programs</h3>
+      <p class="edu__school">Selected for two cross-border summer schools.</p>
+      <ul class="edu__honors">
+        <li>2020 · SJTU × KIT Sino-German Summer School</li>
+        <li>2018 · PKU × HKU Summer School</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── contact ───────── -->
+<section id="contact" class="section section--contact">
+  <div class="contact-card felt-card">
+    <img src="assets/mascots/yiting-mail.svg" alt="" class="mascot mascot--contact" />
+    <span class="section__kicker">04 — Let's talk</span>
+    <h2 class="contact__title">
+      Building something <em>cross-border</em>?<br/>I'd love to hear about it.
+    </h2>
+
+    <div class="contact__grid">
+      <a href="mailto:zhaiyitingting@126.com" class="contact-item">
+        <div class="contact-item__icon">✉</div>
+        <div>
+          <small>Email</small>
+          <strong>zhaiyitingting@126.com</strong>
+        </div>
+      </a>
+      <a href="tel:+8617721139712" class="contact-item">
+        <div class="contact-item__icon">☏</div>
+        <div>
+          <small>Phone</small>
+          <strong>+86 177 2113 9712</strong>
+        </div>
+      </a>
+      <div class="contact-item">
+        <div class="contact-item__icon">⌖</div>
+        <div>
+          <small>Based in</small>
+          <strong>Hong Kong · Shanghai</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <small>© 2026 Yiting Zhai · Crafted with cream, felt, and a little purple.</small>
+  </footer>
+</section>
+
+<script src="hero.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
